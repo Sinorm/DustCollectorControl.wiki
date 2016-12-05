@@ -5,6 +5,8 @@ Instructions: https://openenergymonitor.org/emon/buildingblocks/installing-ardui
 
 EmonLib Github: https://github.com/openenergymonitor/EmonLib
 
+Details on the Arduino circuit are here.
+
 Here is the overall setup:
 ![](http://i.imgur.com/FCpmLVp.jpg)
 
