@@ -5,7 +5,9 @@ Instructions: https://openenergymonitor.org/emon/buildingblocks/installing-ardui
 
 EmonLib Github: https://github.com/openenergymonitor/EmonLib
 
-Details on the Arduino circuit are here.
+Here is a YouTube video demonstrating the system and explaining the overall setup: <https://youtu.be/yRSNGoeAL5M>
+
+Details on the Arduino circuit are here: <https://github.com/Sinorm/DustCollectorControl/wiki/Current-Sensing-Circuit>
 
 Here is the overall setup:
 ![](http://i.imgur.com/FCpmLVp.jpg)
